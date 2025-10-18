@@ -1,0 +1,6 @@
+# ninja log v6
+55	1541	7772241394295114	CMakeFiles/exam.dir/main.cpp.obj	d639dea31eb7ae9d
+1542	1870	7772241409160764	exam.exe	b92aabcbd1f17c71
+3	671	7772249779014287	build.ninja	39ad0a2f48dc04d1
+12	1303	7772257402257623	CMakeFiles/exam.dir/main.cpp.obj	d639dea31eb7ae9d
+1306	1523	7772257415196754	exam.exe	b92aabcbd1f17c71
